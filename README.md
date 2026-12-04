@@ -144,3 +144,46 @@ http://localhost:5173
 A página deverá mostrar o nome "Amar ao Próximo",
 a descrição "Sistema de Gestão de Doações"
 e o status da API acompanhado da data e hora.
+
+## Aula 4 - Autenticacao JWT
+
+### Funcionalidades implementadas
+
+- Login com email e senha.
+- Autenticacao JWT.
+- Senhas protegidas com bcrypt.
+- Rotas protegidas.
+- Painel administrativo.
+- Consulta de doadores.
+- Controle de sessao e logout.
+- Integracao com MySQL.
+
+### Como executar
+
+1. Instalar as dependencias: npm install
+2. Executar database/schema.sql no MySQL.
+3. Executar database/seed.sql no MySQL.
+4. Criar o usuario MySQL da aplicacao.
+5. Configurar o arquivo .env conforme .env.example.
+6. Iniciar a API: npm run api
+7. Em outro terminal: npm run dev
+8. Acessar http://localhost:5173
+
+### Usuario de demonstracao
+
+- Email: admin@amarproximo.com
+- Senha: Teste@123
+
+### Rotas da API
+
+- GET /api/health
+- POST /api/login
+- GET /api/me (protegida)
+- GET /api/doadores (protegida)
+
+Os testes da API estao disponiveis em api.http.
+
+### Seguranca
+
+O arquivo .env nao deve ser publicado no GitHub.
+As credenciais de demonstracao sao exclusivamente academicas.

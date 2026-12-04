@@ -93,3 +93,13 @@ CREATE TABLE entrega_item (
     FOREIGN KEY (id_item)
         REFERENCES item(id_item)
 );
+
+-- Aula 4 - Autenticacao JWT
+
+CREATE TABLE IF NOT EXISTS usuario (
+    id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(100) NOT NULL,
+    email VARCHAR(150) NOT NULL UNIQUE,
+    senha_hash VARCHAR(255) NOT NULL,
+    criado_em TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
